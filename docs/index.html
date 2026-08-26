@@ -9,8 +9,17 @@
   <meta name="apple-mobile-web-app-status-bar-style" content="default">
   <meta name="apple-mobile-web-app-title" content="Family Pick'em">
   <meta name="application-name" content="Family Pick'em">
-  <link rel="icon" type="image/png" href="./apple-touch-icon.png">
-  <link rel="apple-touch-icon" sizes="180x180" href="./apple-touch-icon.png">
+
+  <!-- Use the original verified RGB 512x512 artwork directly. The earlier
+       native 180 asset was palette/indexed and rendered incorrectly on iOS. -->
+  <link rel="icon" type="image/png" sizes="512x512" href="https://raw.githubusercontent.com/beeftitan/family-pickem-assets/main/Pickem_App_Icon_512.png?v=ios-rgb-20260826">
+  <link rel="apple-touch-icon" href="https://raw.githubusercontent.com/beeftitan/family-pickem-assets/main/Pickem_App_Icon_512.png?v=ios-rgb-20260826">
+  <link rel="apple-touch-icon-precomposed" href="https://raw.githubusercontent.com/beeftitan/family-pickem-assets/main/Pickem_App_Icon_512.png?v=ios-rgb-20260826">
+  <meta property="og:title" content="Family College Football Pick'em">
+  <meta property="og:site_name" content="Family Pick'em">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://raw.githubusercontent.com/beeftitan/family-pickem-assets/main/Pickem_App_Icon_512.png?v=ios-rgb-20260826">
+
   <style>
     html,body{width:100%;height:100%;margin:0;overflow:hidden;background:#173550;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
     #app{position:fixed;inset:0;width:100%;height:100%;border:0;background:#173550}
@@ -24,8 +33,8 @@
   </style>
 </head>
 <body>
-  <div id="loading"><div class="card"><img class="logo" src="./apple-touch-icon.png" alt=""><h1>Family College Football Pick'em</h1><p>Opening the league…</p><div class="spinner"></div></div></div>
-  <div id="setup" class="hidden"><div class="card"><img class="logo" src="./apple-touch-icon.png" alt=""><h1>iPhone launcher needs the league link</h1><p>Use the “Copy iPhone Home Screen Link” button in the Pick'em Admin area, then open that link in Safari.</p></div></div>
+  <div id="loading"><div class="card"><img class="logo" src="https://raw.githubusercontent.com/beeftitan/family-pickem-assets/main/Pickem_App_Icon_512.png?v=ios-rgb-20260826" alt=""><h1>Family College Football Pick'em</h1><p>Opening the league…</p><div class="spinner"></div></div></div>
+  <div id="setup" class="hidden"><div class="card"><img class="logo" src="https://raw.githubusercontent.com/beeftitan/family-pickem-assets/main/Pickem_App_Icon_512.png?v=ios-rgb-20260826" alt=""><h1>iPhone launcher needs the league link</h1><p>Use the “Copy iPhone Home Screen Link” button in the Pick'em Admin area, then open that link in the Safari app.</p></div></div>
   <iframe id="app" title="Family College Football Pick'em" allow="clipboard-write" referrerpolicy="no-referrer-when-downgrade"></iframe>
   <script>
     (()=>{
